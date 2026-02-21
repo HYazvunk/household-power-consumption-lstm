@@ -1,0 +1,23 @@
+# Dataset (large file — download separately from UCI)
+household_power_consumption.txt
+
+# Generated intermediate files
+df_hourly.csv
+*.npy
+*.h5
+*.save
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
